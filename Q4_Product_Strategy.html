@@ -19,6 +19,42 @@
 .zoom{position:absolute;z-index:20;bottom:17px;left:50%;transform:translateX(-50%);height:38px;background:#fff;border:1px solid #e1e3e8;border-radius:9px;box-shadow:var(--shadow);display:flex;align-items:center;padding:4px;gap:2px}.zoom button{height:28px;min-width:29px;border:0;background:transparent;border-radius:5px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#5e6571;font-size:13px}.zoom button:hover{background:#f1f0f6}.zoom .percent{min-width:48px;font-size:11px;font-weight:550}.zoom .fit{border-left:1px solid #e7e8ec;border-radius:0;margin-left:3px;padding:0 9px;font-size:10px}.zoom .icon{width:14px;height:14px}.board-meta{position:absolute;left:17px;bottom:20px;font-size:10px;color:#999ea8;display:flex;align-items:center;gap:6px}.board-meta .icon{width:13px;height:13px}.ai-fab{position:absolute;right:18px;bottom:17px;height:38px;border:0;border-radius:9px;padding:0 14px;background:linear-gradient(115deg,#8254e8,#b25ad5);color:#fff;display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600;box-shadow:0 4px 13px rgba(130,84,232,.25);cursor:pointer}.ai-fab .icon{width:16px;height:16px}.help{position:absolute;right:19px;bottom:67px;width:28px;height:28px;border:1px solid #e1e3e8;background:#fff;border-radius:50%;color:#8a909a;box-shadow:var(--shadow);cursor:pointer}
 .share-pop{position:absolute;right:64px;top:52px;width:310px;background:#fff;border:1px solid #e0e2e7;border-radius:11px;box-shadow:0 12px 36px rgba(26,29,40,.16);padding:17px;z-index:50;display:none}.share-pop.open{display:block}.share-pop h3{margin:0 0 4px;font-size:14px}.share-pop .sub{font-size:10px;color:#8a909b;margin-bottom:14px}.share-row{display:flex;align-items:center;gap:9px;background:#f5f4f8;border-radius:7px;padding:9px;margin-bottom:11px}.share-row .icon{width:16px;height:16px;color:#7b61a7}.share-row div{font-size:10px;flex:1}.share-row b{display:block;font-size:11px;margin-bottom:2px}.toggle{width:28px;height:16px;border-radius:10px;background:#7c3aed;padding:2px}.toggle:after{content:"";display:block;width:12px;height:12px;background:#fff;border-radius:50%;margin-left:12px}.copy{width:100%}.share-foot{text-align:center;color:#9a9fa9;font-size:9px;margin-top:10px}.toast{position:absolute;left:50%;bottom:66px;transform:translate(-50%,10px);background:#272a33;color:#fff;border-radius:7px;padding:9px 13px;font-size:10px;box-shadow:0 5px 18px rgba(0,0,0,.18);opacity:0;transition:.2s;z-index:60;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:1240px){.crumbs{display:none}.plane{transform:scale(.88)}.save-state{display:none}}@media(max-width:1050px){.plane{transform:scale(.74)}.more-people{display:none}.board-title{max-width:220px;overflow:hidden;text-overflow:ellipsis}}@media(max-height:760px){.plane{top:47px;transform:scale(.88)}.toolbar{top:55px}.live-pill{top:10px;right:18px}}
+
+.plane{height:1560px}
+.okrs{left:0;top:660px;width:1140px;height:300px;padding:20px 24px}
+.okr-grid{display:flex;gap:16px;margin-top:12px}
+.okr{flex:1;border:1px solid #e6e8ee;border-left:3px solid var(--accent);border-radius:4px;padding:13px 14px;background:#fcfcfd}
+.okr-o{font-weight:600;font-size:13px;color:#1f232d;margin-bottom:9px;display:flex;gap:7px;align-items:center}
+.okr-tag{background:var(--accent);color:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-radius:3px}
+.kr{display:flex;align-items:center;gap:7px;font-size:11.5px;color:#3a3f4b;padding:4px 0}
+.kr-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+.kr-text{flex:1}.kr-text b{color:#1f232d}
+.kr-pct{font-size:10.5px;font-weight:600;color:var(--accent);background:#f1eefb;padding:1px 6px;border-radius:8px}
+.okr-owner{display:flex;align-items:center;gap:6px;font-size:10.5px;color:#6b7280;margin-top:9px;border-top:1px dashed #e6e8ee;padding-top:8px}
+.research{left:0;top:985px;width:555px;height:300px;padding:20px 24px}
+.insight{position:relative;background:#f8f7fc;border-radius:4px;padding:11px 13px 9px 26px;margin-top:9px}
+.quote-mark{position:absolute;left:9px;top:4px;font-size:26px;color:#8357df;font-family:Georgia,serif}
+.insight p{font-size:12px;color:#2c303a;font-style:italic;margin:0 0 6px}
+.insight-src{display:flex;align-items:center;gap:6px;font-size:10px;color:#6b7280}
+.theme-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.theme{font-size:10.5px;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:12px;padding:3px 10px}
+.risks{left:585px;top:985px;width:555px;height:300px;padding:20px 24px}
+.risk-table{width:100%;border-collapse:collapse;margin-top:11px;font-size:10.8px}
+.risk-table th{text-align:left;color:#6b7280;font-weight:600;border-bottom:1px solid #e6e8ee;padding:5px 6px;font-size:10px;text-transform:uppercase;letter-spacing:.03em}
+.risk-table td{padding:6px;border-bottom:1px solid #f0f1f4;color:#3a3f4b;vertical-align:middle}
+.risk-table td:last-child{white-space:nowrap}
+.sev{font-size:9.5px;font-weight:700;padding:2px 7px;border-radius:8px}
+.sev.high{background:#fde8e8;color:#c0392b}.sev.med{background:#fef3e2;color:#c77700}.sev.low{background:#e7f6ec;color:#1e8e4e}
+.team{left:0;top:1310px;width:1140px;height:230px;padding:20px 24px}
+.role-grid{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.role{display:flex;align-items:center;gap:9px;border:1px solid #e6e8ee;border-radius:4px;padding:9px 12px;width:255px;background:#fcfcfd}
+.role b{font-size:12px;color:#1f232d;display:block}.role span{font-size:10.5px;color:#6b7280}
+.role .raci{margin-left:auto;font-size:11px;font-weight:700;color:#8357df;background:#f1eefb;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.decision-log{display:flex;gap:18px;align-items:center;margin-top:14px;border-top:1px dashed #e6e8ee;padding-top:11px;font-size:10.5px;color:#6b7280;flex-wrap:wrap}
+.decision-log b{color:#1f232d;font-size:11px}
+.sticky.green{left:585px;top:1310px;background:#d6f5d6;color:#2c5d33;transform:rotate(1.5deg)}
+.sticky.blue{left:770px;top:1312px;background:#d4e4ff;color:#2c4a6e;transform:rotate(-2deg)}
+
 </style>
 </head>
 <body>
@@ -101,11 +137,67 @@
         <div class="month"><div class="month-title">December<span>Weeks 10–13</span></div><div class="road-card" style="--accent:#e78b62;--soft:#fdf3ee"><b>General availability</b><p>Polish, enablement, rollout to all workspaces</p><div class="owner"><span class="tiny-avatar a3">AK</span>Alex + Rae · GTM ready</div></div><div class="road-card" style="--accent:#e78b62;--soft:#fdf3ee"><b>Q1 learning review</b><p>Keep, change, stop—and the next bold bet</p></div></div>
       </div>
     </article>
+    
+    <article class="frame okrs" data-frame>
+      <div class="frame-label"><span class="num">04</span>Objectives &amp; key results</div><span class="version-tag">COMMITTED</span>
+      <h2 class="frame-title">What we're committing to this quarter</h2><p class="frame-sub">Three objectives, each with measurable results and a single accountable owner</p>
+      <div class="okr-grid">
+        <div class="okr" style="--accent:#8357df"><div class="okr-o"><span class="okr-tag">O1</span>Make the first session feel magical</div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR1 · Cut time-to-first-shared-board from 6.1m to <b>under 2m</b></span><span class="kr-pct">72%</span></div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR2 · Lift day-1 activation from 41% to <b>64%</b></span><span class="kr-pct">58%</span></div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR3 · Ship guided onboarding to <b>100%</b> of new workspaces</span><span class="kr-pct">35%</span></div>
+          <div class="okr-owner"><span class="tiny-avatar a1">MC</span>Maya Chen · Product</div></div>
+        <div class="okr" style="--accent:#32a4bb"><div class="okr-o"><span class="okr-tag">O2</span>Make collaboration feel alive</div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR1 · Live cursors + presence in <b>every</b> shared board</span><span class="kr-pct">90%</span></div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR2 · Comments resolved within 24h at <b>80%</b></span><span class="kr-pct">44%</span></div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR3 · Weekly active collaborators to <b>10k</b></span><span class="kr-pct">84%</span></div>
+          <div class="okr-owner"><span class="tiny-avatar a2">JL</span>Joon Lee · Engineering</div></div>
+        <div class="okr" style="--accent:#e78b62"><div class="okr-o"><span class="okr-tag">O3</span>Earn the right to grow</div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR1 · Net revenue retention to <b>118%</b></span><span class="kr-pct">61%</span></div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR2 · 5 design partners signed to annual pilots</span><span class="kr-pct">80%</span></div>
+          <div class="kr"><span class="kr-dot"></span><span class="kr-text">KR3 · NPS from 32 to <b>45</b></span><span class="kr-pct">40%</span></div>
+          <div class="okr-owner"><span class="tiny-avatar a4">RS</span>Rae Soto · Growth</div></div>
+      </div>
+    </article>
+    <article class="frame research" data-frame>
+      <div class="frame-label"><span class="num">05</span>Research insights</div>
+      <h2 class="frame-title">What we heard from 12 teams</h2><p class="frame-sub">Synthesis of October customer calls · affinity-mapped</p>
+      <div class="insight"><span class="quote-mark">&ldquo;</span><p>I lose ten minutes just getting everyone onto the same page before we can actually decide anything.</p><div class="insight-src"><span class="tiny-avatar a2">JL</span>Ops lead, 40-person studio · 3 sessions</div></div>
+      <div class="insight"><span class="quote-mark">&ldquo;</span><p>The board is where the thinking happens, but the decisions live in someone's head afterward.</p><div class="insight-src"><span class="tiny-avatar a1">MC</span>Product manager, fintech · 2 sessions</div></div>
+      <div class="insight"><span class="quote-mark">&ldquo;</span><p>If a new teammate can't find the source of truth in a minute, they stop looking.</p><div class="insight-src"><span class="tiny-avatar a3">AK</span>Design director, agency · 4 sessions</div></div>
+      <div class="theme-row"><span class="theme" style="--accent:#8357df">Shared context</span><span class="theme" style="--accent:#32a4bb">Visible decisions</span><span class="theme" style="--accent:#e78b62">Fast first-run</span><span class="theme" style="--accent:#23a97c">Findability</span></div>
+    </article>
+    <article class="frame risks" data-frame>
+      <div class="frame-label"><span class="num">06</span>Risks &amp; mitigations</div>
+      <h2 class="frame-title">What could slow us down</h2><p class="frame-sub">Reviewed every Friday · owner accountable for the mitigation</p>
+      <table class="risk-table"><thead><tr><th>Risk</th><th>Likelihood</th><th>Impact</th><th>Mitigation</th><th>Owner</th></tr></thead><tbody>
+        <tr><td>Real-time sync conflicts at scale</td><td><span class="sev med">Medium</span></td><td><span class="sev high">High</span></td><td>CRDT spike in Nov beta; load-test 200 concurrent editors</td><td><span class="tiny-avatar a2">JL</span>Joon</td></tr>
+        <tr><td>Onboarding scope creep delays GA</td><td><span class="sev high">High</span></td><td><span class="sev med">Medium</span></td><td>Freeze scope after 5 design-partner validations</td><td><span class="tiny-avatar a1">MC</span>Maya</td></tr>
+        <tr><td>Enterprise SSO blocks pilot rollout</td><td><span class="sev med">Medium</span></td><td><span class="sev high">High</span></td><td>Ship SAML + SCIM before December GA</td><td><span class="tiny-avatar a4">RS</span>Rae</td></tr>
+        <tr><td>Presence perf on large boards</td><td><span class="sev low">Low</span></td><td><span class="sev med">Medium</span></td><td>Throttle cursor broadcast; virtualize off-screen frames</td><td><span class="tiny-avatar a3">AK</span>Alex</td></tr>
+      </tbody></table>
+    </article>
+    <article class="frame team" data-frame>
+      <div class="frame-label"><span class="num">07</span>Team &amp; decision rights</div>
+      <h2 class="frame-title">Who owns what</h2><p class="frame-sub">RACI for the quarter · escalations go to Maya</p>
+      <div class="role-grid">
+        <div class="role"><span class="tiny-avatar a1">MC</span><div><b>Maya Chen</b><span>Product · scope &amp; prioritization</span></div><span class="raci">A</span></div>
+        <div class="role"><span class="tiny-avatar a2">JL</span><div><b>Joon Lee</b><span>Engineering · sync &amp; platform</span></div><span class="raci">R</span></div>
+        <div class="role"><span class="tiny-avatar a3">AK</span><div><b>Alex Kim</b><span>Design · first-run &amp; presence UX</span></div><span class="raci">R</span></div>
+        <div class="role"><span class="tiny-avatar a4">RS</span><div><b>Rae Soto</b><span>Growth · pilots &amp; GTM</span></div><span class="raci">C</span></div>
+        <div class="role"><span class="tiny-avatar a2">DV</span><div><b>Devon Park</b><span>QA · release gates</span></div><span class="raci">C</span></div>
+        <div class="role"><span class="tiny-avatar a1">SN</span><div><b>Sana Noor</b><span>Data · activation &amp; NPS</span></div><span class="raci">I</span></div>
+      </div>
+      <div class="decision-log"><b>Decision log</b><span>Oct 14 · CRDT over OT for sync — Joon</span><span>Oct 21 · Guided onboarding default-on — Maya</span><span>Nov 02 · SAML before GA — Rae</span></div>
+    </article>
+    <div class="sticky green"><span class="tape"></span><p>North Star guardrail: never trade activation for dark patterns.</p><div class="sig"><span class="tiny-avatar a4">RS</span>Rae · Growth</div></div>
+    <div class="sticky blue"><span class="tape"></span><p>Load-test 200 concurrent editors before we call sync done.</p><div class="sig"><span class="tiny-avatar a2">JL</span>Joon · Eng</div></div>
+
     <div class="comment-card" id="commentCard" style="display:none"><div class="comment-head"><span class="tiny-avatar a1">MC</span><b>Maya Chen</b><span>2m</span></div><p>Can we validate this with five design partners before Friday’s scope review?</p><div class="comment-actions"><span>Reply</span><span class="resolved">Resolve</span></div></div>
     <div class="cursor maya" id="cursorMaya"><svg viewBox="0 0 20 25"><path d="M2 2 17 14 10 15 7 22z" fill="#805ad5" stroke="#fff" stroke-width="1.5"/></svg><div class="cursor-label">Maya</div></div>
     <div class="cursor leo" id="cursorLeo"><svg viewBox="0 0 20 25"><path d="M2 2 17 14 10 15 7 22z" fill="#23a97c" stroke="#fff" stroke-width="1.5"/></svg><div class="cursor-label">Joon</div></div>
   </section>
-  <div class="board-meta"><svg class="icon"><use href="#i-clock"/></svg>Edited just now<span>·</span><span>3 frames</span></div>
+  <div class="board-meta"><svg class="icon"><use href="#i-clock"/></svg>Edited 4 minutes ago<span>·</span><span>7 frames</span></div>
   <div class="zoom"><button id="zoomOut" title="Zoom out"><svg class="icon"><use href="#i-minus"/></svg></button><button class="percent" id="zoomPercent">100%</button><button id="zoomIn" title="Zoom in"><svg class="icon"><use href="#i-plus"/></svg></button><button class="fit" id="fit"><svg class="icon"><use href="#i-fit"/></svg>&nbsp;Fit</button></div>
   <button class="help">?</button><button class="ai-fab" id="aiFab"><svg class="icon"><use href="#i-spark"/></svg>Boardmix AI</button>
 </main>
